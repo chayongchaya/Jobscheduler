@@ -153,7 +153,3 @@ The app will be available at `http://localhost:3000`
 This project is for personal and educational use.
 
 ---
-
-<div align="center">
-  <sub>Built with ❤️ using React, TypeScript & Google Gemini AI</sub>
-</div>
